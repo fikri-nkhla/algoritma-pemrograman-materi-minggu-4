@@ -1,0 +1,56 @@
+# NAMA : FIKRI NAKHLAH RAFI
+# KELAS : A/STI
+# NIM : 22615023
+# TUGAS : WEEK 4 
+
+
+
+
+kode_nota = input("masukkan kode nota anda :")
+nama_pembeli = input("nama anda :")
+
+
+b1_nama = input("nama barang 1 : ")
+b1_harga = float(input("harga barang 1 : "))
+b1_jumlah = int(input("jumlah barang 1 :"))
+
+b2_nama = input("nama barang 2 :")
+b2_harga = float(input("harga barang 2 :"))
+b2_jumlah = int(input('jumlah barang 2 :'))
+
+b3_nama = input("nama barang 3 :")
+b3_harga = float(input("harga barang 3 :"))
+b3_jumlah = int(input("jumlah barang 3 :"))
+
+persen_diskon = float(input("persen diskon (%): "))
+ongkos_kirim = float(input("ongkos kirim (RP): "))
+uang_masuk = float(input("uang customer (RP): "))
+
+total1 = b1_harga * b1_jumlah
+total2 = b2_harga * b2_jumlah
+total3 = b3_harga * b3_jumlah
+
+subtotal = total1 + total2 + total3
+diskon = subtotal * (persen_diskon / 100)
+total_bayar = (subtotal - diskon) + ongkos_kirim
+kembalian = uang_masuk - total_bayar
+
+print("===================================================")
+print("NOTA BELANJA 3 BARANG")
+print("kode nota:", kode_nota, "| Nama Pembeli :", nama_pembeli)
+print("===================================================")
+
+print ("No | Nama Barang              | Jumlah  |  Harga satuan  | Total")
+print("-" * 50)
+print("1   | ",b1_nama, "        |", b1_jumlah, "      |", b1_harga, "         |  Rp:", total1)
+print("2   | ",b2_nama, "        |", b2_jumlah, "      |", b2_harga, "         |  Rp:", total2)
+print("3   | ",b3_nama, "        |", b3_jumlah, "      |", b3_harga, "         |  Rp:", total3)
+
+
+print ("subtotal  : Rp", subtotal)
+print ("diskon   (", persen_diskon, "%)   : Rp", diskon)
+print ("ongkir            : Rp", ongkos_kirim)
+print ('total bayar       : Rp', total_bayar)
+print ("uang diterima     : Rp", uang_masuk)
+print ("kembalian         : Rp", kembalian)
+print ("===================================================")
